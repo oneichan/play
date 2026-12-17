@@ -1,0 +1,1 @@
+phina.define("PixelSprite",{superClass:"Sprite",init:function(image,width,height){this.superInit(image,width,height)},draw:function(canvas){canvas.save();canvas.imageSmoothingEnabled=false;this.superMethod("draw",canvas);canvas.restore()}});

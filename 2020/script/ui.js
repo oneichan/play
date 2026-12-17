@@ -1,0 +1,1 @@
+phina.define("AnimateButton",{superClass:"Button",init:function(options){options=(options||{}).$safe(AnimateButton.defaults);this.superInit(options);var scaleMin=options.scaleMin;this.on("pointstay",function(){this.setScale(scaleMin,scaleMin)});this.on("pointend",function(){this.setScale(1,1)})},_static:{defaults:{scaleMin:.95}}});
